@@ -1,0 +1,11 @@
+{
+  "name": "cryptoadz-baseuri",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Rehearse (anvil fork) and prepare the Safe transaction that points the original CrypToadz contract at the on-chain CrypToadzChained renderer via an ERC-4804 web3:// baseURI.",
+  "scripts": {
+    "prepare-tx": "node toadz-baseuri.mjs",
+    "verify": "node toadz-baseuri.mjs verify"
+  }
+}
